@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Handicrafts | KROTTON INTERNATIONAL</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+  <style>
+    .gallery-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+      border: 1px solid #ddd;
+    }
+    .gallery-item {
+      background: #fff;
+      padding: 10px;
+    }
+    #handicrafts-hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/handicrafts/1.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    #handicrafts-hero .hero-content {
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      z-index: 1;
+      padding: 20px;
+    }
+    #handicrafts-hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    #handicrafts-hero p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="animated-bg"></div>
+
+  <header class="header styled-header">
+    <div class="container header-flex">
+      <div class="logo-horizontal-group">
+        <a href="index.html" style="display:flex;align-items:center;text-decoration:none;">
+          <img src="images/logo/logo2.png" alt="KROTTON Logo" class="logo-img">
+          <div class="logo-text-block">
+            <span class="logo-tagline-alt">Manufacturing Excellence</span>
+          </div>
+        </a>
+      </div>
+      <nav class="navbar">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="granite-and-marble.html">Granite and Marble</a></li>
+          <li><a href="petrochemicals.html">Petrochemicals</a></li>
+          <li><a href="handicrafts.html">Handicrafts</a></li>
+          <li><a href="organic.html">Organic</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-video-bg">
+      <video src="videos/cutteryt-_1_.mp4" autoplay loop muted playsinline preload="metadata" class="hero-video" poster="images/hero-4.png"></video>
+      <div class="hero-ripple-overlay"></div>
+    </div>
+    <div class="hero-animated-text" id="heroAnimatedText">
+      <span>K</span><span>r</span><span>o</span><span>t</span><span>t</span><span>o</span><span>n</span>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h2>Handicrafts</h2>
+        <p>Celebrating tradition with modern artistry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Gallery Section -->
+  <section class="product-gallery">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Our Handicraft Categories</h2>
+      <div class="gallery-grid">
+        <!-- 1. Traditional Cane Bamboo stool (mudha) -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" 
+          data-description="Our traditional cane bamboo stool (mudha) is handcrafted by skilled artisans using age-old techniques passed down through generations. Each stool is woven from natural cane and bamboo, creating a lightweight yet sturdy seating solution. The intricate weaving pattern not only adds visual appeal but also ensures durability and comfort. The stool features a comfortable seating surface and is perfect for both indoor and outdoor use. Available in various sizes and designs to suit different spaces and preferences."
+          data-features="Handwoven from natural cane and bamboo|Traditional craftsmanship|Lightweight and portable|Eco-friendly materials|Multiple size options|Comfortable seating surface|Durable construction|Suitable for indoor and outdoor use">
+          <img src="images/handicrafts/stool.jpg" alt="Traditional Cane Bamboo stool (mudha)" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Traditional Cane Bamboo stool (mudha)</h4>
+            <p>Handcrafted traditional stool with intricate weaving and natural materials.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 2. Wooden Jute charpai (khat) -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100"
+          data-description="Our wooden jute charpai (khat) is a traditional Indian bed frame that combines rustic charm with modern comfort. Each charpai is crafted from solid wood with a handwoven jute surface that provides excellent breathability and comfort. The wooden frame is treated to resist termites and moisture, ensuring long-lasting durability. Perfect for traditional homes, guest rooms, or outdoor spaces, the charpai offers a unique blend of cultural heritage and practical functionality."
+          data-features="Solid wood frame construction|Handwoven jute surface|Breathable and comfortable|Termite and moisture resistant|Traditional Indian design|Multiple size options|Durable wooden legs|Perfect for guest rooms">
+          <img src="images/handicrafts/wooden.jpg" alt="Wooden Jute charpai (khat)" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Wooden Jute charpai (khat)</h4>
+            <p>Traditional Indian bed frame with handwoven jute surface for comfort.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 3. Wooden Cane bamboo chair -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200"
+          data-description="Our wooden cane bamboo chair is crafted with attention to detail and comfort. The chair features a sturdy wooden frame with handwoven cane panels that provide excellent ventilation and comfort. The ergonomic design ensures proper posture and support during extended sitting. Each chair is finished with natural oils to enhance the wood's beauty and provide protection. Perfect for living rooms, verandas, or outdoor spaces where you want to combine style with comfort."
+          data-features="Sturdy wooden frame|Handwoven cane panels|Ergonomic design|Natural oil finish|Excellent ventilation|Comfortable seating|Durable construction|Suitable for various spaces">
+          <img src="images/handicrafts/chair.jpg" alt="Wooden Cane bamboo chair" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Wooden Cane bamboo chair</h4>
+            <p>Ergonomic chair with handwoven cane panels for comfort and style.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 4. Handmade Ceramic pots -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300"
+          data-description="Our handmade ceramic pots are crafted by skilled artisans using traditional pottery techniques. Each pot is individually thrown on the wheel and fired in high-temperature kilns for durability. The pots feature unique glazes and finishes that add character and beauty to any space. Available in various sizes, shapes, and colors, these pots are perfect for indoor plants, decorative purposes, or as functional storage containers. The natural clay material ensures excellent drainage and promotes healthy plant growth."
+          data-features="Hand-thrown on pottery wheel|High-temperature kiln fired|Unique glazes and finishes|Excellent drainage properties|Multiple sizes and shapes|Natural clay material|Suitable for indoor plants|Decorative and functional">
+          <img src="images/handicrafts/ceramic pots.jpg" alt="Handmade Ceramic pots" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Handmade Ceramic pots</h4>
+            <p>Artisan-crafted ceramic pots with unique glazes for plants and decoration.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 5. Ceramic planters -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400"
+          data-description="Our ceramic planters are designed to showcase your plants while adding elegance to your space. Each planter is crafted from high-quality ceramic with a smooth, modern finish that complements any interior style. The planters feature proper drainage holes and are available in various sizes to accommodate different plant types. The durable construction ensures long-lasting beauty, while the contemporary designs make them perfect for modern homes, offices, or outdoor spaces."
+          data-features="High-quality ceramic construction|Smooth modern finish|Proper drainage holes|Multiple size options|Contemporary designs|Durable construction|Suitable for various plants|Perfect for modern spaces">
+          <img src="images/handicrafts/ceramic planters.jpg" alt="Ceramic planters" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Ceramic planters</h4>
+            <p>Modern ceramic planters with smooth finish for elegant plant display.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 6. Copper Bottle -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500"
+          data-description="Our traditional copper water bottle combines ancient wisdom with modern functionality. Each bottle is crafted from pure copper using traditional metalworking techniques. Copper is known for its natural antimicrobial properties and health benefits. The bottle features a secure lid and is designed to keep water cool naturally. Perfect for daily use, the copper bottle not only serves as a functional water container but also adds a touch of traditional elegance to your lifestyle."
+          data-features="Pure copper construction|Traditional metalworking|Natural antimicrobial properties|Keeps water cool|Secure lid design|Health benefits|Traditional elegance|Daily use functionality">
+          <img src="images/handicrafts/water bottle.jpg" alt="Copper Bottle" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Copper Bottle</h4>
+            <p>Traditional copper water bottle with health benefits and elegant design.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 7. Brass metal wall Art -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600"
+          data-description="Our brass metal wall art showcases the rich cultural heritage of Indian craftsmanship. Each piece is handcrafted from solid brass using traditional metalworking techniques. The intricate designs feature traditional motifs and patterns that tell stories of our cultural heritage. The brass is polished to a beautiful golden finish and can be displayed as wall art or used as decorative elements. Perfect for adding warmth and character to living rooms, offices, or cultural spaces."
+          data-features="Solid brass construction|Handcrafted traditional designs|Intricate cultural motifs|Beautiful golden finish|Traditional metalworking|Wall art and decoration|Cultural heritage pieces|Perfect for various spaces">
+          <img src="images/handicrafts/brass.jpg" alt="Brass metal wall Art" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Brass metal wall Art</h4>
+            <p>Handcrafted brass wall art featuring traditional cultural motifs and designs.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 8. Wooden Cane furniture -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="700"
+          data-description="Our wooden cane furniture combines the natural beauty of wood with the elegance of handwoven cane. Each piece is crafted by skilled artisans who carefully select and work with the finest materials. The furniture features sturdy wooden frames with handwoven cane panels that provide excellent ventilation and comfort. The natural finish enhances the wood's grain and creates a warm, inviting atmosphere. Perfect for creating a cozy, traditional ambiance in any space."
+          data-features="Sturdy wooden frames|Handwoven cane panels|Natural wood finish|Excellent ventilation|Traditional craftsmanship|Comfortable design|Durable construction|Warm, inviting atmosphere">
+          <img src="images/handicrafts/wooden cane furniture.jpg" alt="Wooden Cane furniture" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Wooden Cane furniture</h4>
+            <p>Traditional furniture combining wooden frames with handwoven cane panels.</p>
+          </div>
+        </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Why Choose Our Handicrafts?</h2>
+      <div class="features-grid">
+        <div class="feature-item" data-aos="fade-up">
+          <i class="fas fa-hands"></i>
+          <h3>Artisanal Quality</h3>
+          <p>Handcrafted by skilled artisans</p>
+        </div>
+        <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-palette"></i>
+          <h3>Unique Designs</h3>
+          <p>Blending tradition with modern aesthetics</p>
+        </div>
+        <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-certificate"></i>
+          <h3>Premium Materials</h3>
+          <p>Only the finest materials used</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 KROTTON INTERNATIONAL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Product Title</h3>
+        <span class="modal-close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image">
+          <img id="modalImage" src="" alt="Product Image">
+        </div>
+        <div class="modal-details">
+          <h4>Product Details</h4>
+          <p id="modalDescription">Product description goes here.</p>
+          <h4>Features</h4>
+          <ul id="modalFeatures">
+            <!-- Features will be added dynamically -->
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="contact.html" class="modal-btn">Get More Information</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/navigation.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

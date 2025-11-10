@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Petrochemical Products | KROTTON INTERNATIONAL</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <div class="animated-bg"></div>
+z
+  <header class="header styled-header">
+    <div class="container header-flex">
+      <div class="logo-horizontal-group">
+        <a href="index.html" style="display:flex;align-items:center;text-decoration:none;">
+          <img src="images/logo/logo2.png" alt="KROTTON Logo" class="logo-img">
+          <div class="logo-text-block">
+            <span class="logo-tagline-alt">Manufacturing Excellence</span>
+          </div>
+        </a>
+      </div>
+      <nav class="navbar">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="granite-and-marble.html">Granite and Marble</a></li>
+          <li><a href="petrochemicals.html">Petrochemicals</a></li>
+          <li><a href="handicrafts.html">Handicrafts</a></li>
+          <li><a href="organic.html">Organic</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-video-bg">
+      <video src="videos/bitumen new.mp4" autoplay loop muted playsinline preload="metadata" class="hero-video" poster="images/hero-bg3.png"></video>
+      <div class="hero-ripple-overlay"></div>
+    </div>
+    <div class="hero-animated-text" id="heroAnimatedText">
+      <span>K</span><span>r</span><span>o</span><span>t</span><span>t</span><span>o</span><span>n</span>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h2>Petrochemicals</h2>
+        <p>Fueling progress with quality and innovation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Gallery Section -->
+  <section class="product-gallery">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Our Petrochemical Categories</h2>
+      <div class="gallery-grid">
+        <!-- 1. Bitumen -->
+        <a class="gallery-item-link" href="#">
+        <div class="gallery-item" data-aos="zoom-in"
+          data-description="Our premium bitumen is manufactured to meet international standards for road construction and waterproofing applications. This high-grade bitumen is produced through advanced refining processes that ensure consistent quality and performance. The material offers excellent binding properties, weather resistance, and durability. Perfect for asphalt paving, road construction, waterproofing membranes, and industrial applications. Our bitumen is available in various penetration grades to suit different climatic conditions and project requirements."
+          data-features="International quality standards|Multiple penetration grades (30/40, 60/70, 80/100)|Excellent binding properties|Weather-resistant formulation|Suitable for various climates|High durability|Low temperature susceptibility|Professional application support">
+          <img src="images/petrochemicals/bitumen.png" alt="Bitumen" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Bitumen</h4>
+            <p>High-grade bitumen for road construction and waterproofing applications.</p>
+          </div>
+        </div>
+        </a>
+        <!-- 2. Bitumen Emulsion -->
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100"
+          data-description="Our bitumen emulsion is a modern, eco-friendly solution for road construction and maintenance. This innovative product combines bitumen with water and emulsifying agents to create a stable, easy-to-apply material. The emulsion can be applied at ambient temperatures, reducing energy consumption and environmental impact. Perfect for surface treatments, tack coats, seal coats, and cold mix applications. The product offers excellent adhesion, quick setting times, and superior performance in various weather conditions."
+          data-features="Eco-friendly formulation|Ambient temperature application|Quick setting properties|Excellent adhesion|Multiple emulsion types (CSS, CRS, CMS)|Reduced energy consumption|Superior weather resistance|Professional application guidance">
+          <img src="images/petrochemicals/bitumen emulsion.png" alt="Bitumen Emulsion" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Bitumen Emulsion</h4>
+            <p>Modern emulsion for eco-friendly road construction and maintenance.</p>
+          </div>
+        </div>
+        <!-- 3. Light Naphtha -->
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200"
+          data-description="Our light naphtha is a high-purity petroleum distillate essential for various industrial applications. This premium product is produced through advanced distillation processes that ensure consistent quality and purity. Light naphtha serves as a key feedstock for petrochemical manufacturing, solvent applications, and fuel blending. The product meets strict quality specifications and is available in different grades to suit specific industrial requirements. Perfect for chemical manufacturing, paint and coating industries, and fuel production."
+          data-features="High-purity petroleum distillate|Advanced distillation process|Multiple industrial applications|Key petrochemical feedstock|Solvent applications|Fuel blending component|Strict quality specifications|Professional technical support">
+          <img src="images/petrochemicals/naptha.png" alt="Light Naphtha" class="gallery-img">
+          <div class="gallery-caption">
+            <h4>Light Naphtha</h4>
+            <p>High-purity distillate for petrochemical manufacturing and industrial applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Product Title</h3>
+        <span class="modal-close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image">
+          <img id="modalImage" src="" alt="Product Image">
+        </div>
+        <div class="modal-details">
+          <h4>Product Details</h4>
+          <p id="modalDescription">Product description goes here.</p>
+          <h4>Features</h4>
+          <ul id="modalFeatures">
+            <!-- Features will be added dynamically -->
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="contact.html" class="modal-btn">Get More Information</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Why Choose Our Petrochemical Products?</h2>
+      <div class="features-grid">
+        <div class="feature-item" data-aos="fade-up">
+          <i class="fas fa-flask"></i>
+          <h3>Quality Assured</h3>
+          <p>Rigorous testing and quality control standards</p>
+        </div>
+        <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-industry"></i>
+          <h3>Industry Expertise</h3>
+          <p>Decades of manufacturing experience</p>
+        </div>
+        <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-cogs"></i>
+          <h3>Custom Solutions</h3>
+          <p>Tailored products for specific applications</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 KROTTON INTERNATIONAL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/navigation.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
